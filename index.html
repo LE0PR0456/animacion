@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="./img/icon.png" type="z-icon">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <title>De Leo</title>
+</head>
+<body class="bg-[#ffe4e6] flex items-center justify-center min-h-screen relative">
+
+    <div id="gif-container" class="text-center p-8 rounded-2xl w-full max-w-sm">
+
+        <img src="./assets/img/flowerDog.gif" 
+             alt="Perritos con flores" 
+             class="rounded-xl w-48 h-auto mx-auto mb-8 shadow-md">
+        
+        <h1 class="text-3xl font-bold mb-8 text-gray-800">
+            Do you love me?
+        </h1>
+
+        <div class="flex justify-center space-x-4">
+            
+            <button id="btn-y" class="bg-red-500 hover:bg-[#f27e99] text-white font-semibold py-3 px-6 rounded-full shadow-lg transition duration-200">
+                Yes
+            </button>
+            
+            <span id="btn-n-spacer" class="py-3 px-6 rounded-full inline-block"></span>
+        </div>
+
+    </div>
+
+    <button id="btn-n"
+            class="bg-red-500 hover:bg-[#f27e99] text-white font-semibold py-3 px-6 rounded-full shadow-lg transition duration-200 absolute">
+        No
+    </button>
+    
+    <div id="heartLoader" class="hidden absolute top-0 left-0 w-full h-full flex items-center justify-center bg-[#ffe4e6] z-10">
+        <img src="./assets/img/load.gif" 
+             alt="carga" 
+             class="w-20 h-20 animate-pulse"> 
+    </div>
+
+    <div id="resultContainer" class="hidden text-center p-8 rounded-2xl w-full max-w-sm z-20">
+        
+        <img id="gifResult"
+             src="./assets/img/final.gif" 
+             alt="gif final" 
+             class="rounded-xl w-48 h-auto mx-auto mb-8 shadow-md">
+        
+        <h1 class="text-3xl font-bold mb-8 text-gray-800 text-center">
+            I knew it
+        </h1>
+    </div>
+    
+<script src="./assets/js/animaciones.js"></script>
+</body>
+</html>
